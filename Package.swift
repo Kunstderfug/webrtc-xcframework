@@ -20,8 +20,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "LiveKitWebRTC",
-            url: "https://github.com/livekit/webrtc-xcframework/releases/download/150.7871.10/LiveKitWebRTC.xcframework.zip",
-            checksum: "8a521ec9ce843b143310c92260077717d3ddb4df82c21f3d99da92c455b7dd60"
+            url: "https://github.com/Kunstderfug/webrtc-xcframework/releases/download/150.7871.10-stereo.1/LiveKitWebRTC.xcframework.zip",
+            checksum: "dae321258093c1d20a0220184d61e596e9768435844987e31a3bc7888de694fe"
         ),
     ]
 )
